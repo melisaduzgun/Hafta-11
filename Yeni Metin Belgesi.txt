@@ -1,0 +1,11 @@
+SELECT SUM(sut_lt)*40/
+(SELECT DATEDIFF(day, '2014-02-13','2016-12-25') AS Expr1) AS ciro
+FROM alinan_sut
+
+SELECT *
+FROM verilen_urun
+ORDER BY urun_tutar desc
+
+SELECT SUM(sut_tutar) AS Expr1
+FROM alinan_sut
+WHERE (musteri_kodu=202)
