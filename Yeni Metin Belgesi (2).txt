@@ -1,0 +1,4 @@
+SELECT musteri_kodu, sum(sut_tutar) AS toplam
+FROM alinan_sut
+GROUP BY musteri_kodu
+ORDER BY toplam DESC
